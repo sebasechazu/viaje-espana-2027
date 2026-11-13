@@ -29,3 +29,4 @@ Proyecto de **investigación**: se relevan variables y posibilidades para un via
 | `logistica.md` | Vuelos, trenes, equipaje, Compostela |
 | `equipamiento.md` | Clima, ropa, mochila |
 | `preparacion.md` | Entrenamiento, papeles, efectivo, ahorro |
+| `comparacion-opciones.pdf` | Resumen gráfico de las dos opciones, generado por `scripts/comparar_opciones.py` (con los números cargados a mano desde `presupuesto.md` y `opciones.md`) |
